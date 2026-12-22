@@ -1,4 +1,3 @@
-DROP DATABASE IF EXISTS UniversityCourseManagement;
 CREATE DATABASE UniversityCourseManagement;
 USE UniversityCourseManagement;
 
