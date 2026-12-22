@@ -156,7 +156,7 @@ VALUES
 -- --------------------------------------------- 1. QUESTION (CRUD)-------------------------------------------------
 SELECT * FROM students;
 
--- Demonstrates an actual update affecting rows, then restores the official name
+
 UPDATE departments
 SET DepartmentName = 'CS'
 WHERE DepartmentID = 1;
